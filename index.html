@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estacionamento - Cálculo de Tempo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Calculadora de Estacionamento</h1>
+
+    <form id="parkingForm" class="card">
+      <label for="valor">Valor pago (R$):</label>
+
+      <input
+        id="valor"
+        name="valor"
+        type="text"
+        inputmode="decimal"
+        placeholder="Ex.: 2,50"
+        autocomplete="off"
+      />
+
+      <button type="submit">Calcular</button>
+      <button type="button" id="btnLimpar" class="secondary">Limpar</button>
+    </form>
+
+    <section class="card" aria-live="polite">
+      <h2>Resultado</h2>
+      <p id="resultado" class="resultado">Informe um valor acima.</p>
+    </section>
+
+    <footer class="hint">
+      <p>
+        Tabela: R$1,00 → 30min | R$1,75 → 60min | R$3,00 → 120min
+      </p>
+    </footer>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
